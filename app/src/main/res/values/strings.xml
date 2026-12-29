@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">ProCard 27</string>
+
+    <!-- Navigation -->
+    <string name="nav_hub">Accueil</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_clubs">Clubs</string>
+    <string name="nav_career">Carrière</string>
+    <string name="nav_squad">Vestiaire</string>
+
+    <!-- Hub -->
+    <string name="hub_eyebrow">ÉDITION SAISON 27</string>
+    <string name="hub_title">CRÉE TA LÉGENDE</string>
+    <string name="hub_subtitle">Personnalise visage, coiffure, accessoires, stats et signe dans un vrai club.</string>
+    <string name="hub_cta_create">Nouveau joueur</string>
+    <string name="hub_saved_title">Mes cartes créées</string>
+    <string name="hub_empty_title">Aucune carte enregistrée</string>
+    <string name="hub_empty_tip">Ouvre le Studio ou choisis un archétype pour forger ton premier joueur.</string>
+    <string name="hub_archetypes_title">Démarrage rapide</string>
+
+    <!-- Studio -->
+    <string name="studio_view_avatar">Avatar</string>
+    <string name="studio_view_card">Carte</string>
+    <string name="studio_save">Sauvegarder</string>
+    <string name="studio_saved_msg">Joueur enregistré</string>
+    <string name="studio_new_msg">Nouveau brouillon prêt</string>
+    <string name="studio_randomize">Aléatoire</string>
+    <string name="studio_tab_identity">Identité</string>
+    <string name="studio_tab_face">Visage</string>
+    <string name="studio_tab_hair">Coiffure</string>
+    <string name="studio_tab_accessories">Style</string>
+    <string name="studio_tab_stats">Stats</string>
+
+    <!-- Clubs -->
+    <string name="clubs_title">Clubs &amp; Ligues</string>
+    <string name="clubs_search_hint">Rechercher un club ou une ville…</string>
+    <string name="clubs_all_leagues">Toutes</string>
+    <string name="clubs_current_label">CLUB ACTUEL</string>
+    <string name="clubs_assign_btn">Signer ici</string>
+    <string name="clubs_assigned_badge">SIGNÉ</string>
+
+    <!-- Squad -->
+    <string name="squad_title">Vestiaire</string>
+    <string name="squad_share">Partager</string>
+    <string name="squad_edit">Modifier</string>
+    <string name="squad_delete">Supprimer</string>
+    <string name="squad_duplicate">Dupliquer</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_stadium_banner">Stade illuminé de nuit</string>
+    <string name="cd_player_preview">Aperçu du joueur personnalisé</string>
+    <string name="cd_club_crest">Blason du club</string>
+    <string name="cd_randomize">Générer un joueur aléatoire</string>
+    <string name="cd_save_player">Sauvegarder le joueur</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "ProCard 27",
+  "description": "Créateur de joueur de football moderne avec personnalisation du visage, coiffures, accessoires, stats et assignation à de vrais clubs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
